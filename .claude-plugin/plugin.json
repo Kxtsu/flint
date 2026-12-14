@@ -1,0 +1,43 @@
+{
+  "name": "flint",
+  "version": "1.0.0",
+  "description": "Lean agent mode: least code, fewest tokens read and written, no quality lost. Built on Ponytail and Caveman.",
+  "license": "MIT AND Apache-2.0",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"require(path.join(process.env.CLAUDE_PLUGIN_ROOT,process.argv[1]))\" hooks/flint.js start",
+            "timeout": 15,
+            "statusMessage": "Loading flint mode..."
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"require(path.join(process.env.CLAUDE_PLUGIN_ROOT,process.argv[1]))\" hooks/flint.js subagent",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"require(path.join(process.env.CLAUDE_PLUGIN_ROOT,process.argv[1]))\" hooks/flint.js prompt",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

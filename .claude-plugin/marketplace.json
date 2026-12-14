@@ -1,0 +1,12 @@
+{
+  "name": "flint",
+  "owner": { "name": "flint" },
+  "plugins": [
+    {
+      "name": "flint",
+      "description": "Lean agent mode: least code, fewest tokens read and written, no quality lost.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

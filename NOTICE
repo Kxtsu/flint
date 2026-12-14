@@ -1,0 +1,29 @@
+Flint
+Licensed under MIT (see LICENSE-MIT) and Apache-2.0 (see LICENSE-APACHE).
+
+This product combines and modifies work from two projects:
+
+Ponytail - https://github.com/dietrichgebert/ponytail
+Copyright (c) 2026 DietrichGebert. MIT License (LICENSE-MIT).
+  - skills/flint/SKILL.md: section 2, the floor and the lite/full/ultra levels are
+    adapted from skills/ponytail/SKILL.md (rewritten and merged).
+  - hooks/map.js: ported from hooks/ponytail-map.js (env var renamed).
+  - hooks/flint.js and statusline/: same design as Ponytail's activation,
+    subagent and mode-tracker hooks and statusline; new code.
+  - skills/flint-review/SKILL.md: check list modeled on ponytail-review.
+
+Caveman - https://github.com/JuliusBrussee/caveman
+Copyright 2026 Julius Brussee. Apache License 2.0 (LICENSE-APACHE).
+  - skills/flint/SKILL.md: sections 1, 3 and 4, the break-the-rules list, the
+    pre-send check and the ultra prose style are adapted from skills/caveman,
+    skills/ultracave, skills/native/native-core.md, skills/investigate-first,
+    skills/verify-and-stop and skills/cavecrew (rewritten and merged).
+  - skills/flint-review/SKILL.md: format adapted from skills/caveman-review.
+  - skills/flint-commit/SKILL.md: adapted from skills/caveman-commit.
+  - skills/flint-compress/SKILL.md: idea from skills/caveman-compress; new
+    implementation with no external provider.
+  - agents/flint-scout.md: adapted from skills/caveman-explore.
+All files listed above were modified.
+
+"Caveman" is a trademark of Julius Brussee. Flint is not affiliated with or
+endorsed by Caveman or Ponytail.
