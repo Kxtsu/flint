@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="How Flint runs: three Claude Code events go through one hook, which adds the ruleset, switches levels, and briefs subagents.">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,1 L9,5 L0,9" fill="none" stroke="#77716A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="520" rx="16" fill="#161513"/>
+  <rect x="0.5" y="0.5" width="1279" height="519" rx="15.5" fill="none" stroke="#EEE9E1" stroke-opacity="0.08"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" fill="#77716A">
+      <text x="40" y="48">Claude Code event</text>
+      <text x="420" y="48">Flint</text>
+      <text x="840" y="48">What the agent gets</text>
+    </g>
+
+    <g fill="#1F1D1A" stroke="#EEE9E1" stroke-opacity="0.08">
+      <rect x="40" y="72" width="300" height="96" rx="12"/>
+      <rect x="40" y="212" width="300" height="96" rx="12"/>
+      <rect x="40" y="352" width="300" height="96" rx="12"/>
+    </g>
+    <g font-size="20" font-weight="500" fill="#EEE9E1">
+      <text x="64" y="114">Session start</text>
+      <text x="64" y="254">You send a prompt</text>
+      <text x="64" y="394">A subagent starts</text>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" fill="#A8A196">
+      <text x="64" y="142">startup · resume · clear · compact</text>
+      <text x="64" y="282">UserPromptSubmit</text>
+      <text x="64" y="422">SubagentStart</text>
+    </g>
+
+    <rect x="420" y="72" width="320" height="376" rx="14" fill="#282521" stroke="#EEE9E1" stroke-opacity="0.12"/>
+    <text x="448" y="116" font-size="22" font-weight="500" fill="#EEE9E1">One hook<tspan fill="#F07A3A">.</tspan></text>
+    <text x="448" y="144" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" fill="#A8A196">hooks/flint.js</text>
+    <line x1="448" y1="168" x2="712" y2="168" stroke="#EEE9E1" stroke-opacity="0.08"/>
+    <g font-size="15">
+      <text x="448" y="204" fill="#A8A196">Level, per session</text>
+      <text x="448" y="226" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" fill="#EEE9E1">~/.claude/flint/sessions/&lt;id&gt;</text>
+      <text x="448" y="268" fill="#A8A196">Default for new sessions</text>
+      <text x="448" y="290" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" fill="#EEE9E1">~/.claude/flint/default</text>
+      <text x="448" y="332" fill="#A8A196">Codebase map, 3 s budget</text>
+      <text x="448" y="354" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" fill="#EEE9E1">hooks/map.js</text>
+      <text x="448" y="396" fill="#A8A196">Fails open: an error never</text>
+      <text x="448" y="418" fill="#A8A196">blocks your session</text>
+    </g>
+
+    <g fill="#1F1D1A" stroke="#EEE9E1" stroke-opacity="0.08">
+      <rect x="840" y="72" width="400" height="96" rx="12"/>
+      <rect x="840" y="212" width="400" height="96" rx="12"/>
+      <rect x="840" y="352" width="400" height="96" rx="12"/>
+    </g>
+    <g font-size="18" font-weight="500" fill="#EEE9E1">
+      <text x="864" y="112">Ruleset at your level, plus map</text>
+      <text x="864" y="252">Level switch, status or off</text>
+      <text x="864" y="392">The same ruleset, inherited</text>
+    </g>
+    <g font-size="14" fill="#A8A196">
+      <text x="864" y="142">Compact and resume keep the live level</text>
+      <text x="864" y="282">Ordinary prompts add nothing</text>
+      <text x="864" y="422">flint-scout answers in path:line only</text>
+    </g>
+
+    <g stroke="#77716A" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+      <line x1="340" y1="120" x2="414" y2="120"/>
+      <line x1="340" y1="260" x2="414" y2="260"/>
+      <line x1="340" y1="400" x2="414" y2="400"/>
+      <line x1="740" y1="120" x2="834" y2="120"/>
+      <line x1="740" y1="260" x2="834" y2="260"/>
+      <line x1="740" y1="400" x2="834" y2="400"/>
+    </g>
+  </g>
+</svg>

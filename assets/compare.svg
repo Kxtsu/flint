@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-label="The same answer from a typical agent and from an agent running Flint.">
+  <rect width="1280" height="500" rx="16" fill="#161513"/>
+  <rect x="0.5" y="0.5" width="1279" height="499" rx="15.5" fill="none" stroke="#EEE9E1" stroke-opacity="0.08"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="52" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" fill="#77716A">Prompt</text>
+    <text x="112" y="52" font-size="17" fill="#EEE9E1">The orders page got slow. Why?</text>
+
+    <rect x="40" y="80" width="588" height="380" rx="12" fill="#1F1D1A" stroke="#EEE9E1" stroke-opacity="0.08"/>
+    <rect x="652" y="80" width="588" height="380" rx="12" fill="#1F1D1A" stroke="#F07A3A" stroke-opacity="0.45"/>
+
+    <text x="64" y="120" font-size="18" font-weight="500" fill="#A8A196">Typical agent</text>
+    <text x="604" y="120" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" fill="#77716A" text-anchor="end">96 words</text>
+    <text x="676" y="120" font-size="18" font-weight="500" fill="#EEE9E1">With Flint<tspan fill="#F07A3A">.</tspan></text>
+    <text x="1216" y="120" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" fill="#F07A3A" text-anchor="end">30 words</text>
+    <line x1="64" y1="140" x2="604" y2="140" stroke="#EEE9E1" stroke-opacity="0.08"/>
+    <line x1="676" y1="140" x2="1216" y2="140" stroke="#EEE9E1" stroke-opacity="0.08"/>
+
+    <g font-size="16" fill="#A8A196">
+      <text x="64" y="176">Great question! After reviewing your code, I can see that the</text>
+      <text x="64" y="202">slowdown you're noticing is most likely caused by an N+1</text>
+      <text x="64" y="228">query problem. In the getOrders function, you're fetching the</text>
+      <text x="64" y="254">list of orders and then, for each order, making a separate</text>
+      <text x="64" y="280">database call to load its customer. With 500 orders, that</text>
+      <text x="64" y="306">means 501 queries. To fix this, I'd suggest using eager</text>
+      <text x="64" y="332">loading so that the customers are fetched in a single query</text>
+      <text x="64" y="358">alongside the orders. Let me know if you'd like me to</text>
+      <text x="64" y="384">implement this for you, or if there's anything else I can</text>
+      <text x="64" y="410">help with!</text>
+    </g>
+
+    <g font-size="16" fill="#EEE9E1">
+      <text x="676" y="176">N+1 in getOrders: one customer query per order, so 501</text>
+      <text x="676" y="202">queries for 500 orders. Eager-load customers:</text>
+    </g>
+    <rect x="676" y="222" width="540" height="48" rx="8" fill="#282521"/>
+    <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15">
+      <text x="696" y="252" fill="#EEE9E1">Order.findAll({ include: Customer })</text>
+      <text x="676" y="306" fill="#A8A196">src/orders/service.ts:31</text>
+    </g>
+    <text x="676" y="350" font-size="16" fill="#A8A196">Not measured yet: check the page load after the change.</text>
+  </g>
+</svg>

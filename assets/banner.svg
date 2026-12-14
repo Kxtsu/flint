@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Flint: read less, write less code, say less, lose nothing">
+  <rect width="1280" height="400" rx="16" fill="#161513"/>
+  <rect x="0.5" y="0.5" width="1279" height="399" rx="15.5" fill="none" stroke="#EEE9E1" stroke-opacity="0.08"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="88" y="196" font-size="104" font-weight="500" fill="#EEE9E1" letter-spacing="-3">flint<tspan fill="#F07A3A">.</tspan></text>
+    <text x="92" y="252" font-size="26" fill="#A8A196">Read less. Write less code. Say less.</text>
+    <text x="92" y="290" font-size="26" fill="#EEE9E1">Lose nothing.</text>
+  </g>
+  <text x="92" y="346" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" fill="#77716A">Claude Code plugin  ·  Ponytail + Caveman, merged  ·  MIT / Apache-2.0</text>
+
+  <!-- knapped flint, facets lit from the top left -->
+  <g stroke="#EEE9E1" stroke-opacity="0.14" stroke-width="1" stroke-linejoin="round">
+    <polygon points="840,150 930,95 900,170" fill="#5A544B"/>
+    <polygon points="930,95 1050,110 1040,175" fill="#504A42"/>
+    <polygon points="930,95 1040,175 900,170" fill="#4A453D"/>
+    <polygon points="1050,110 1130,170 1040,175" fill="#433E37"/>
+    <polygon points="1130,170 1150,250 1040,175" fill="#3A3630"/>
+    <polygon points="800,250 840,150 900,170" fill="#4E4840"/>
+    <polygon points="800,250 900,170 905,265" fill="#3F3A34"/>
+    <polygon points="900,170 1040,175 975,210" fill="#474139"/>
+    <polygon points="900,170 975,210 905,265" fill="#3B3731"/>
+    <polygon points="1040,175 1150,250 1010,275" fill="#34302B"/>
+    <polygon points="1040,175 1010,275 975,210" fill="#3D3832"/>
+    <polygon points="975,210 1010,275 905,265" fill="#35312C"/>
+    <polygon points="800,250 905,265 860,320" fill="#302C28"/>
+    <polygon points="905,265 1010,275 960,345" fill="#2C2925"/>
+    <polygon points="905,265 960,345 860,320" fill="#282522"/>
+    <polygon points="1010,275 1150,250 1090,320" fill="#2E2A26"/>
+    <polygon points="1010,275 1090,320 960,345" fill="#272421"/>
+  </g>
+  <polyline points="800,250 840,150 930,95 1050,110 1130,170" fill="none" stroke="#EEE9E1" stroke-opacity="0.32" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- the spark -->
+  <g transform="translate(-8,18)">
+  <g stroke="#F07A3A" stroke-width="2" stroke-linecap="round">
+    <line x1="1124" y1="140" x2="1148" y2="112"/>
+    <line x1="1130" y1="148" x2="1166" y2="140"/>
+    <line x1="1118" y1="134" x2="1122" y2="100"/>
+    <line x1="1132" y1="156" x2="1158" y2="166"/>
+  </g>
+  <circle cx="1176" cy="104" r="3" fill="#F07A3A"/>
+  <circle cx="1192" cy="122" r="2" fill="#F07A3A" fill-opacity="0.7"/>
+  <circle cx="1164" cy="82" r="1.5" fill="#F07A3A" fill-opacity="0.5"/>
+  </g>
+</svg>
